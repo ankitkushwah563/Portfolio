@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+  <div class="logo">Ankit</div>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <!-- Nav Links -->
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm <span>Ankit</span> 👋</h1>
+    
+    <h2>
+      I'm a <span id="typing"></span>
+    </h2>
+
+    <p>
+      Computer Science student passionate about building modern web applications.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+
+  <!-- Optional Image -->
+  <div class="hero-image">
+    <img src="profile.jpeg" alt="profile">
+  </div>
+</section>
+<section id="about" class="about">
+  <div class="about-container">
+
+    <!-- Image -->
+    <div class="about-image">
+      <img src="about.jpg" alt="about image">
+    </div>
+
+    <!-- Content -->
+    <div class="about-content">
+      <h2>About Me</h2>
+
+      <p>
+        I'm a Computer Science student who is passionate about web development 
+        and building modern, responsive websites. I enjoy learning new technologies 
+        and solving real-world problems through code.
+      </p>
+
+      <p>
+        Currently, I am focusing on improving my skills in HTML, CSS, and JavaScript 
+        while working on projects to strengthen my portfolio.
+      </p>
+
+      <!-- Info -->
+      <div class="about-info">
+        <p><strong>Name:</strong> Ankit</p>
+        <p><strong>Email:</strong> ankitkushwaha56300@gmail.com</p>
+      </div>
+
+      <!-- Buttons -->
+      <div class="about-buttons">
+        <a href="Resume Ankit.pdf" download class="btn primary">Download CV</a>
+        <a href="#contact" class="btn secondary">Hire Me</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="skills" class="skills">
+  <h2>My Skills</h2>
+
+  <div class="skills-container">
+
+    <!-- Skill -->
+    <div class="skill">
+      <p>HTML</p>
+      <div class="progress-bar">
+        <div class="progress html"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>CSS</p>
+      <div class="progress-bar">
+        <div class="progress css"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress-bar">
+        <div class="progress js"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="projects" class="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects-container">
+
+    <!-- Project Card 1 -->
+    <div class="project-card">
+      <img src="images/project1.png" alt="project">
+
+      <div class="project-info">
+        <h3>To-Do App</h3>
+        <p>A simple task manager built using HTML, CSS, and JavaScript.</p>
+
+        <div class="project-buttons">
+          <a href="https://your-live-link.com" target="_blank" class="btn primary">View</a>
+          <a href="https://github.com/your-repo" target="_blank" class="btn secondary">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Card 2 -->
+    <div class="project-card">
+      <img src="images/project2.png" alt="project">
+
+      <div class="project-info">
+        <h3>Weather App</h3>
+        <p>Fetches real-time weather data using API.</p>
+
+        <div class="project-buttons">
+          <a href="#" class="btn primary">View</a>
+          <a href="#" class="btn secondary">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <p>Feel free to connect with me 👇</p>
+
+  <div class="social-links">
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="social-btn whatsapp">
+      WhatsApp
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-btn linkedin">
+      LinkedIn
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/yourusername" target="_blank" class="social-btn github">
+      GitHub
+    </a>
+
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
